@@ -3,7 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rots Group</title>
+  <title>Rots Group | Hotels &amp; Luxury Property in Europe &amp; Africa</title>
+  <meta name="description" content="Rots Group is a hospitality and property company with hotels, apartments, and luxury stays in South Africa, Cyprus, and Greece." />
+  <link rel="canonical" href="https://www.rotsgroup.org/" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Rots Group" />
+  <meta property="og:title" content="Rots Group | Hotels &amp; Luxury Property in Europe &amp; Africa" />
+  <meta property="og:description" content="Rots Group is a hospitality and property company with hotels, apartments, and luxury stays in South Africa, Cyprus, and Greece." />
+  <meta property="og:url" content="https://www.rotsgroup.org/" />
+  <meta property="og:image" content="https://i.postimg.cc/C5n5YyhN/Zimbali-backrounnd.jpg" />
+  <meta property="og:image:alt" content="Timber deck and garden at Emerald Eden, Zimbali, a Rots Group property" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="800" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Rots Group | Hotels &amp; Luxury Property in Europe &amp; Africa" />
+  <meta name="twitter:description" content="Rots Group is a hospitality and property company with hotels, apartments, and luxury stays in South Africa, Cyprus, and Greece." />
+  <meta name="twitter:image" content="https://i.postimg.cc/C5n5YyhN/Zimbali-backrounnd.jpg" />
+  <meta name="twitter:image:alt" content="Timber deck and garden at Emerald Eden, Zimbali, a Rots Group property" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Rots Group",
+    "url": "https://www.rotsgroup.org/",
+    "logo": "https://i.postimg.cc/dQ6PgBjJ/r-OTS-LOGO.png",
+    "image": "https://i.postimg.cc/C5n5YyhN/Zimbali-backrounnd.jpg",
+    "description": "Hospitality and property company with hotels, apartments, and luxury stays in South Africa, Cyprus, and Greece.",
+    "areaServed": ["South Africa", "Cyprus", "Greece"]
+  }
+  </script>
   <style>
     :root{
       --navy:#0A1A33; 
@@ -62,7 +92,7 @@
     @keyframes fadeUp{0%{opacity:0;transform:translateY(20px);}100%{opacity:1;transform:translateY(0);}}
     @keyframes fadeIn{0%{opacity:0;}100%{opacity:1;}}
 
-    section{padding:80px 6vw;max-width:1200px;margin:0 auto}
+    section{padding:80px 6vw;max-width:1200px;margin:0 auto;scroll-margin-top:110px}
     h2.section-title{font-size:clamp(24px,3vw,34px);margin:0 0 28px;border-bottom:1px solid rgba(255,255,255,.08);padding-bottom:10px;color:#dcdcdc}
 
     .story p{line-height:1.8;font-size:1.05rem;max-width:950px;margin:auto;text-align:justify;color:#e0e0e0;font-style:italic;}
@@ -82,10 +112,20 @@
     .toggle-btn{margin:10px 16px;background:none;border:1px solid rgba(255,255,255,.3);color:var(--text);padding:6px 12px;border-radius:8px;cursor:pointer;transition:0.3s}
     .toggle-btn:hover{background:rgba(255,255,255,.1)}
 
+    .figures{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;list-style:none;margin:0 0 36px;padding:0}
+    .figure{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:14px;padding:22px 14px;text-align:center}
+    .figure-value{font-size:clamp(32px,4vw,46px);font-weight:600;letter-spacing:.02em;color:var(--silver);line-height:1}
+    .figure-label{margin-top:8px;font-size:.95rem;font-weight:600;letter-spacing:.04em}
+    .figure-detail{margin:8px auto 0;max-width:24ch;font-size:.82rem;line-height:1.4;opacity:.75}
+
     .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
     .service-card{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:14px;padding:22px}
     .service-card h3{margin:0 0 8px}
-    .service-card p{opacity:.9}
+    .service-card p{margin:0;opacity:.9;line-height:1.55}
+    .service-card ul{list-style:none;margin:14px 0 0;padding:0}
+    .service-card li{position:relative;margin:8px 0;padding-left:16px;font-size:.95rem;line-height:1.45;opacity:.92}
+    .service-card li::before{content:'';position:absolute;left:0;top:.55em;width:6px;height:6px;border-radius:50%;background:var(--silver)}
+    .service-card p.service-example{margin-top:16px;padding-top:12px;border-top:1px solid rgba(255,255,255,.08);font-size:.92rem;font-style:italic;line-height:1.5}
 
     form{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px}
     form input,form textarea{background:#0f203f;color:var(--text);border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:12px;font-size:1rem}
@@ -96,8 +136,8 @@
     .links a{color:#cfcfcf;text-decoration:none;margin-right:16px;opacity:.85}
     .links a:hover{opacity:1}
 
-    @media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}.services{grid-template-columns:1fr}form{grid-template-columns:1fr}}
-    @media(max-width:620px){.grid{grid-template-columns:1fr}}
+    @media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}.services{grid-template-columns:1fr}.figures{grid-template-columns:repeat(2,1fr)}form{grid-template-columns:1fr}}
+    @media(max-width:620px){.grid{grid-template-columns:1fr}.figures{gap:10px}.figure{padding:18px 10px}.figure-detail{font-size:.78rem}}
   </style>
 </head>
 <body>
@@ -130,6 +170,28 @@
 
   <section id="portfolio">
     <h2 class="section-title">Our Portfolio</h2>
+    <ul class="figures" aria-label="Portfolio in figures">
+      <li class="figure">
+        <div class="figure-value">8</div>
+        <div class="figure-label">Properties</div>
+        <div class="figure-detail">Hotels, residences &amp; a restaurant</div>
+      </li>
+      <li class="figure">
+        <div class="figure-value">3</div>
+        <div class="figure-label">Countries</div>
+        <div class="figure-detail">South Africa, Cyprus &amp; Greece</div>
+      </li>
+      <li class="figure">
+        <div class="figure-value">253</div>
+        <div class="figure-label">Hotel rooms</div>
+        <div class="figure-detail">The Lakes 161 · Sylva 92</div>
+      </li>
+      <li class="figure">
+        <div class="figure-value">2</div>
+        <div class="figure-label">Hotels</div>
+        <div class="figure-detail">Including a 4-star hotel &amp; convention centre near OR Tambo</div>
+      </li>
+    </ul>
     <div class="grid">
       <!-- Property 1: Iconyc Apartments -->
       <div class="property-card">
@@ -306,15 +368,36 @@
     <div class="services">
       <div class="service-card">
         <h3>Hospitality Operations</h3>
-        <p>Expert analysis for hotels, villas, and short-term rentals. We pinpoint inefficiencies and deliver strategies that elevate guest experience and profitability. We don’t manage — we transform.</p>
+        <p>We don’t manage — we transform. The direction comes from hotels we run ourselves.</p>
+        <ul>
+          <li>Guest rooms, in-house amenities, and on-site venues</li>
+          <li>A convention centre run alongside the hotel stay</li>
+          <li>Operational review of hotels, villas, and short-term rentals</li>
+          <li>Guest-experience standards for rooms and shared spaces</li>
+        </ul>
+        <p class="service-example">Drawn from running The Lakes Hotel — 161 rooms and a convention centre near OR Tambo — and Sylva Hotel in Limassol.</p>
       </div>
       <div class="service-card">
         <h3>Property Consulting</h3>
-        <p>Feasibility, renovation, and repositioning guidance. We align design vision with commercial performance to maximize long-term value.</p>
+        <p>Feasibility, renovation, and repositioning, with design set against how the property will be used.</p>
+        <ul>
+          <li>Feasibility for hospitality and residential projects</li>
+          <li>Renovation and repositioning guidance</li>
+          <li>Apartments, interiors, and shared spaces planned together</li>
+          <li>Finishes and amenities held to one standard</li>
+        </ul>
+        <p class="service-example">Drawn from developing ICONYC luxury apartments in Johannesburg.</p>
       </div>
       <div class="service-card">
         <h3>Product Sourcing</h3>
-        <p>We source premium furniture, finishes, and amenities tailored to each project’s identity — connecting you with quality suppliers.</p>
+        <p>Hotel furniture, finishes, and fittings, specified for the property and bought direct.</p>
+        <ul>
+          <li>Hotel furniture, finishes, and fittings</li>
+          <li>Direct from manufacturers in Foshan, China</li>
+          <li>Supplier vetting and quality checks before dispatch</li>
+          <li>Shipping coordination to South Africa</li>
+        </ul>
+        <p class="service-example">For example, furniture, finishes, and fittings for our South African properties, sourced from manufacturers in Foshan.</p>
       </div>
     </div>
   </section>
